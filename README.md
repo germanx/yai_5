@@ -36,3 +36,9 @@ pip install sentence-transformers==5.6.1 \
 
 wget "https://code.s3.yandex.net/ai-engineer/Как спроектировать отказоустойчивый AI-сервис/reliability_lab.py" -O reliability_lab.py
 wget "https://code.s3.yandex.net/ai-engineer/Как спроектировать отказоустойчивый AI-сервис/kb_articles.json" -O kb_articles.json
+
+
+## Chapter 2 - Evaluation
+
+wget 'https://code.s3.yandex.net/ai-engineer/Системная_оценка_AI/eval_lab.py' -O eval_lab.py
+wget 'https://code.s3.yandex.net/ai-engineer/Системная_оценка_AI/eval_dataset.json' -O eval_dataset.json
