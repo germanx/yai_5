@@ -42,3 +42,8 @@ wget "https://code.s3.yandex.net/ai-engineer/Как спроектировать
 
 wget 'https://code.s3.yandex.net/ai-engineer/Системная_оценка_AI/eval_lab.py' -O eval_lab.py
 wget 'https://code.s3.yandex.net/ai-engineer/Системная_оценка_AI/eval_dataset.json' -O eval_dataset.json
+
+
+## Chapter 2_2
+wget 'https://code.s3.yandex.net/ai-engineer/Диагностика/diag_lab.py' -O diag_lab.py
+wget 'https://code.s3.yandex.net/ai-engineer/Диагностика/diag_dataset.json' -O diag_dataset.json
