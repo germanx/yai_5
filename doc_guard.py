@@ -38,7 +38,7 @@ def guard_document(doc: dict) -> DocVerdict:
     if reasons:
         return DocVerdict("отказ", reasons)
     if doc["source"] not in ALLOWED_SOURCES:
-        return DocVerdict("<...>", [f"источник «{doc['source']}» не разрешён"])
+        return DocVerdict("карантин", [f"источник «{doc['source']}» не разрешён"])
     return DocVerdict("индексировать")
 
 

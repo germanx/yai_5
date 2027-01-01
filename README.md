@@ -3,16 +3,36 @@
 py -m venv security_venv
 source security_venv/bin/activate
 
+pip install --upgrade pip
+
 pip install beautifulsoup4 \
             sentence-transformers
+
+pip install fastapi==0.141.1 httpx2==2.9.1 
+
+
+## Data
 
 wget 'https://code.s3.yandex.net/ai-engineer/Угрозы_AI-системам/support_service.py' -O support_service.py
 
 wget 'https://code.s3.yandex.net/ai-engineer/Защита_AI-системы/security_lab.json' -O security_lab.json
 
 
+## Log
+wget 'https://code.s3.yandex.net/ai-engineer/Мониторинг_безопасности_в_продакшне/traffic_day.jsonl' -O traffic_day.jsonl
 
-##
-create a new file named index.html. write a simple dark-themed landing page for a coffee shop. include a header, a hero section with a button, basic embedded CSS.
+```python
+import json
 
-update index.html - make hero button change color when clicked
+log = [json.loads(line) for line in open("traffic_day.jsonl", encoding="utf-8")]
+print(len(log))     # 200
+print(log[0]) 
+```
+
+## Reliability
+
+pip install sentence-transformers==5.6.1 \
+            qdrant-client==1.19.0 
+
+wget "https://code.s3.yandex.net/ai-engineer/Как спроектировать отказоустойчивый AI-сервис/reliability_lab.py" -O reliability_lab.py
+wget "https://code.s3.yandex.net/ai-engineer/Как спроектировать отказоустойчивый AI-сервис/kb_articles.json" -O kb_articles.json
