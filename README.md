@@ -47,3 +47,13 @@ wget 'https://code.s3.yandex.net/ai-engineer/Системная_оценка_AI/
 ## Chapter 2_2
 wget 'https://code.s3.yandex.net/ai-engineer/Диагностика/diag_lab.py' -O diag_lab.py
 wget 'https://code.s3.yandex.net/ai-engineer/Диагностика/diag_dataset.json' -O diag_dataset.json
+
+
+## Chapter 3_1
+
+wget 'https://code.s3.yandex.net/ai-engineer/Анализ_узких_мест/perf_lab.py' -O perf_lab.py
+wget 'https://code.s3.yandex.net/ai-engineer/Анализ_узких_мест/perf_dataset.json' -O perf_dataset.json
+wget 'https://code.s3.yandex.net/ai-engineer/Анализ_узких_мест/docker-compose.yml' -O docker-compose.yml
+
+curl http://localhost:3010/api/public/health
+
